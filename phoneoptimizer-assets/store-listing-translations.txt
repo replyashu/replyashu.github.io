@@ -1,0 +1,656 @@
+Store listing translations for Phone Optimizer. App name stays "Phone Optimizer" in every language.
+
+=== ar (Arabic) ===
+Short description: اعرف ما يبطئ هاتفك، وأوقف التطبيقات في الخلفية، وحرر الذاكرة بصدق.
+Full description:
+يعرض لك Phone Optimizer ما يستهلك فعلاً ذاكرة هاتفك ومساحة التخزين والبطارية، وينقلك مباشرة إلى إعداد Android المناسب لإصلاحه. مصمم للهواتف التي تحتوي على 2 إلى 8 غيغابايت من الذاكرة.
+
+لا أزرار "تسريع" وهمية: يدير Android الذاكرة بنفسه، وإغلاق كل التطبيقات في الخلفية يجعل الهاتف أبطأ عادةً. يشرح Phone Optimizer ما يفيد فعلاً ولا يفعل إلا ما ينجح.
+
+• الذاكرة بنظرة واحدة: المستخدمة والحرة والمخزنة مؤقتاً
+• استخدام التخزين مع اختصار لتحرير المساحة
+• اكتشف التطبيقات التي نادراً ما تستخدمها والتي تعمل في الخلفية
+• نقرة واحدة إلى معلومات التطبيق أو إعدادات البطارية أو حدود الخلفية أو إلغاء التثبيت
+• إيقاف التطبيقات في الخلفية حيث يسمح Android بذلك
+• وضع متقدم اختياري مع Shizuku أو الروت: ذاكرة كل تطبيق، الإيقاف الإجباري، منع العمل في الخلفية
+
+تبقى بيانات استخدامك على هاتفك. مجاني مع إعلان صغير، وترقية Pro لمرة واحدة تزيل الإعلانات وتفتح الوضع المتقدم.
+
+=== bn-BD (Bangla) ===
+Short description: ফোন ধীর হওয়ার কারণ দেখুন, ব্যাকগ্রাউন্ড অ্যাপ বন্ধ করুন, মেমরি খালি করুন।
+Full description:
+Phone Optimizer দেখায় আপনার ফোনের মেমরি, স্টোরেজ ও ব্যাটারি আসলে কী ব্যবহার করছে, এবং ঠিক করতে সরাসরি সঠিক Android সেটিংয়ে নিয়ে যায়। ২ থেকে ৮ GB RAM-এর ফোনের জন্য তৈরি।
+
+কোনো ভুয়া "বুস্ট" বোতাম নেই: Android নিজেই মেমরি সামলায়, আর সব ব্যাকগ্রাউন্ড অ্যাপ বন্ধ করলে ফোন সাধারণত আরও ধীর হয়। Phone Optimizer বোঝায় কী সত্যিই কাজে দেয় এবং শুধু সেটাই করে।
+
+• এক নজরে মেমরি: ব্যবহৃত, খালি ও ক্যাশড RAM
+• স্টোরেজ ব্যবহার এবং জায়গা খালি করার শর্টকাট
+• যে অ্যাপ কম ব্যবহার করেন এবং যেগুলো ব্যাকগ্রাউন্ডে চলে সেগুলো খুঁজুন
+• এক ট্যাপে অ্যাপ তথ্য, ব্যাটারি সেটিং, ব্যাকগ্রাউন্ড সীমা বা আনইনস্টল
+• Android যেখানে অনুমতি দেয় সেখানে ব্যাকগ্রাউন্ড অ্যাপ বন্ধ করুন
+• Shizuku বা রুট দিয়ে ঐচ্ছিক অ্যাডভান্সড মোড: প্রতি অ্যাপের মেমরি, ফোর্স-স্টপ, ব্যাকগ্রাউন্ডে চলা বন্ধ
+
+আপনার ব্যবহারের তথ্য ফোনেই থাকে। ছোট বিজ্ঞাপনসহ বিনামূল্যে; এককালীন Pro আপগ্রেড বিজ্ঞাপন সরায় ও অ্যাডভান্সড মোড খোলে।
+
+=== cs-CZ (Czech) ===
+Short description: Zjistěte, co zpomaluje telefon, zastavte aplikace na pozadí a uvolněte paměť.
+Full description:
+Phone Optimizer ukazuje, co skutečně využívá paměť, úložiště a baterii vašeho telefonu, a přenese vás rovnou do správného nastavení Androidu. Pro telefony s 2–8 GB RAM.
+
+Žádná falešná tlačítka „zrychlit“: Android si paměť spravuje sám a zabíjení všech aplikací na pozadí telefon obvykle zpomalí. Phone Optimizer vysvětlí, co pomáhá, a dělá jen to, co funguje.
+
+• Paměť na první pohled: využitá, volná a mezipaměť RAM
+• Využití úložiště se zkratkou k uvolnění místa
+• Najděte aplikace, které skoro nepoužíváte, a ty, které běží na pozadí
+• Jedním klepnutím do informací o aplikaci, nastavení baterie, omezení na pozadí nebo odinstalace
+• Zastavení aplikací na pozadí tam, kde to Android dovolí
+• Volitelný pokročilý režim se Shizuku nebo rootem: paměť jednotlivých aplikací, vynucené zastavení, zákaz běhu na pozadí
+
+Údaje o používání zůstávají ve vašem telefonu. Zdarma s malou reklamou; jednorázové Pro odstraní reklamy a odemkne pokročilý režim.
+
+=== da-DK (Danish) ===
+Short description: Se hvad der gør telefonen langsom, stop baggrundsapps og frigør hukommelse.
+Full description:
+Phone Optimizer viser, hvad der reelt bruger telefonens hukommelse, lagerplads og batteri, og fører dig direkte til den rigtige Android-indstilling. Lavet til telefoner med 2–8 GB RAM.
+
+Ingen falske "boost"-knapper: Android styrer selv hukommelsen, og at lukke alle baggrundsapps gør normalt telefonen langsommere. Phone Optimizer forklarer, hvad der hjælper, og gør kun det, der virker.
+
+• Hukommelse på et øjeblik: brugt, ledig og cachelagret RAM
+• Lagerforbrug med genvej til at frigøre plads
+• Find apps du sjældent bruger, og apps der kører i baggrunden
+• Ét tryk til appinfo, batteriindstillinger, baggrundsbegrænsning eller afinstallation
+• Stop baggrundsapps, hvor Android tillader det
+• Valgfri avanceret tilstand med Shizuku eller root: hukommelse pr. app, tving stop, bloker kørsel i baggrunden
+
+Dine brugsdata bliver på telefonen. Gratis med en lille annonce; en engangsopgradering til Pro fjerner annoncer og låser avanceret tilstand op.
+
+=== de-DE (German) ===
+Short description: Sieh, was dein Handy bremst, stoppe Hintergrund-Apps und gib Speicher frei.
+Full description:
+Phone Optimizer zeigt, was wirklich Arbeitsspeicher, Speicherplatz und Akku deines Handys verbraucht, und bringt dich direkt zur passenden Android-Einstellung. Für Handys mit 2–8 GB RAM.
+
+Keine falschen „Boost“-Knöpfe: Android verwaltet den Speicher selbst, und alle Hintergrund-Apps zu beenden macht Handys meist langsamer. Phone Optimizer erklärt, was hilft, und tut nur, was wirklich funktioniert.
+
+• Speicher auf einen Blick: belegter, freier und zwischengespeicherter RAM
+• Speicherplatz mit Verknüpfung zum Freigeben
+• Finde Apps, die du selten nutzt, und Apps, die im Hintergrund laufen
+• Mit einem Tipp zu App-Info, Akku-Einstellungen, Hintergrundbeschränkung oder Deinstallation
+• Hintergrund-Apps stoppen, wo Android es erlaubt
+• Optionaler Expertenmodus mit Shizuku oder Root: Speicher pro App, Beenden erzwingen, Hintergrundbetrieb sperren
+
+Deine Nutzungsdaten bleiben auf dem Handy. Kostenlos mit kleiner Werbung; ein einmaliges Pro-Upgrade entfernt Werbung und schaltet den Expertenmodus frei.
+
+=== el-GR (Greek) ===
+Short description: Δείτε τι καθυστερεί το κινητό, σταματήστε εφαρμογές παρασκηνίου.
+Full description:
+Το Phone Optimizer δείχνει τι χρησιμοποιεί πραγματικά τη μνήμη, τον αποθηκευτικό χώρο και την μπαταρία του κινητού σας και σας πηγαίνει στη σωστή ρύθμιση του Android. Για κινητά με 2–8 GB RAM.
+
+Χωρίς ψεύτικα κουμπιά «επιτάχυνσης»: το Android διαχειρίζεται μόνο του τη μνήμη και το κλείσιμο όλων των εφαρμογών παρασκηνίου συνήθως κάνει το κινητό πιο αργό. Το Phone Optimizer εξηγεί τι βοηθά και κάνει μόνο ό,τι λειτουργεί.
+
+• Η μνήμη με μια ματιά: χρησιμοποιημένη, ελεύθερη και προσωρινή RAM
+• Χρήση αποθηκευτικού χώρου με συντόμευση για απελευθέρωση χώρου
+• Βρείτε εφαρμογές που χρησιμοποιείτε σπάνια και όσες τρέχουν στο παρασκήνιο
+• Με ένα πάτημα σε πληροφορίες εφαρμογής, μπαταρία, περιορισμό παρασκηνίου ή απεγκατάσταση
+• Διακοπή εφαρμογών παρασκηνίου όπου το επιτρέπει το Android
+• Προαιρετική προηγμένη λειτουργία με Shizuku ή root: μνήμη ανά εφαρμογή, αναγκαστική διακοπή, αποκλεισμός παρασκηνίου
+
+Τα δεδομένα χρήσης μένουν στο κινητό σας. Δωρεάν με μια μικρή διαφήμιση· μια εφάπαξ αναβάθμιση Pro αφαιρεί τις διαφημίσεις και ξεκλειδώνει την προηγμένη λειτουργία.
+
+=== es-ES (Spanish, Spain) ===
+Short description: Descubre qué ralentiza tu móvil, detén apps en segundo plano y libera memoria.
+Full description:
+Phone Optimizer te muestra qué usa de verdad la memoria, el almacenamiento y la batería de tu móvil, y te lleva directamente al ajuste de Android adecuado. Pensado para móviles con 2 a 8 GB de RAM.
+
+Sin falsos botones de "acelerar": Android gestiona la memoria por sí mismo y cerrar todas las apps en segundo plano suele hacer el móvil más lento. Phone Optimizer explica qué ayuda y solo hace lo que funciona.
+
+• La memoria de un vistazo: RAM usada, libre y en caché
+• Uso del almacenamiento con acceso directo para liberar espacio
+• Encuentra las apps que casi no usas y las que funcionan en segundo plano
+• Con un toque: información de la app, batería, límites en segundo plano o desinstalar
+• Detén apps en segundo plano donde Android lo permite
+• Modo avanzado opcional con Shizuku o root: memoria por app, forzar detención, bloquear segundo plano
+
+Tus datos de uso se quedan en tu móvil. Gratis con un pequeño anuncio; una mejora Pro de pago único quita los anuncios y desbloquea el modo avanzado.
+
+=== es-419 (Spanish, Latin America) ===
+Short description: Descubre qué hace lento tu celular, detén apps en segundo plano, libera memoria.
+Full description:
+Phone Optimizer te muestra qué usa realmente la memoria, el almacenamiento y la batería de tu celular, y te lleva directo a la configuración de Android correcta. Hecho para celulares con 2 a 8 GB de RAM.
+
+Sin botones falsos de "acelerar": Android administra la memoria por sí solo y cerrar todas las apps en segundo plano suele hacer el celular más lento. Phone Optimizer explica qué ayuda y solo hace lo que funciona.
+
+• La memoria de un vistazo: RAM usada, libre y en caché
+• Uso del almacenamiento con atajo para liberar espacio
+• Encuentra las apps que casi no usas y las que se ejecutan en segundo plano
+• Con un toque: información de la app, batería, límites en segundo plano o desinstalar
+• Detén apps en segundo plano donde Android lo permite
+• Modo avanzado opcional con Shizuku o root: memoria por app, forzar detención, bloquear segundo plano
+
+Tus datos de uso se quedan en tu celular. Gratis con un anuncio pequeño; una mejora Pro de pago único quita los anuncios y desbloquea el modo avanzado.
+
+=== fa (Persian) ===
+Short description: ببینید چه چیزی گوشی را کند می‌کند و برنامه‌های پس‌زمینه را متوقف کنید.
+Full description:
+Phone Optimizer نشان می‌دهد چه چیزی واقعاً از حافظه، فضای ذخیره‌سازی و باتری گوشی شما استفاده می‌کند و شما را مستقیم به تنظیم درست Android می‌برد. برای گوشی‌های دارای ۲ تا ۸ گیگابایت رم.
+
+بدون دکمه‌های «افزایش سرعت» جعلی: Android خودش حافظه را مدیریت می‌کند و بستن همه برنامه‌های پس‌زمینه معمولاً گوشی را کندتر می‌کند. Phone Optimizer توضیح می‌دهد چه چیزی کمک می‌کند و فقط کاری را انجام می‌دهد که مؤثر است.
+
+• حافظه در یک نگاه: رم استفاده‌شده، آزاد و کش‌شده
+• مصرف فضای ذخیره‌سازی با میان‌بر برای آزادسازی فضا
+• برنامه‌هایی را که کم استفاده می‌کنید و برنامه‌هایی که در پس‌زمینه اجرا می‌شوند پیدا کنید
+• با یک ضربه به اطلاعات برنامه، تنظیمات باتری، محدودیت پس‌زمینه یا حذف نصب
+• توقف برنامه‌های پس‌زمینه در جایی که Android اجازه می‌دهد
+• حالت پیشرفته اختیاری با Shizuku یا روت: حافظه هر برنامه، توقف اجباری، جلوگیری از اجرای پس‌زمینه
+
+داده‌های استفاده شما روی گوشی می‌ماند. رایگان با یک تبلیغ کوچک؛ ارتقای یک‌باره Pro تبلیغات را حذف و حالت پیشرفته را باز می‌کند.
+
+=== fi-FI (Finnish) ===
+Short description: Näe, mikä hidastaa puhelinta, pysäytä taustasovellukset ja vapauta muistia.
+Full description:
+Phone Optimizer näyttää, mikä todella käyttää puhelimesi muistia, tallennustilaa ja akkua, ja vie sinut suoraan oikeaan Android-asetukseen. Tehty puhelimille, joissa on 2–8 Gt RAM-muistia.
+
+Ei valeboostausnappeja: Android hallitsee muistia itse, ja kaikkien taustasovellusten sulkeminen yleensä hidastaa puhelinta. Phone Optimizer kertoo, mikä auttaa, ja tekee vain sen, mikä toimii.
+
+• Muisti yhdellä silmäyksellä: käytetty, vapaa ja välimuistissa oleva RAM
+• Tallennustilan käyttö ja pikakuvake tilan vapauttamiseen
+• Löydä sovellukset, joita käytät harvoin, ja ne, jotka toimivat taustalla
+• Yhdellä napautuksella sovelluksen tietoihin, akkuasetuksiin, taustarajoituksiin tai poistoon
+• Pysäytä taustasovelluksia, kun Android sallii sen
+• Valinnainen edistynyt tila Shizukulla tai rootilla: sovelluskohtainen muisti, pakkopysäytys, taustakäytön esto
+
+Käyttötietosi pysyvät puhelimessa. Ilmainen pienellä mainoksella; kertamaksullinen Pro poistaa mainokset ja avaa edistyneen tilan.
+
+=== fr-FR (French) ===
+Short description: Voyez ce qui ralentit votre téléphone, arrêtez les applis en arrière-plan.
+Full description:
+Phone Optimizer vous montre ce qui utilise vraiment la mémoire, le stockage et la batterie de votre téléphone, et vous emmène directement au bon réglage Android. Conçu pour les téléphones de 2 à 8 Go de RAM.
+
+Pas de faux boutons « boost » : Android gère lui-même la mémoire, et fermer toutes les applis en arrière-plan ralentit généralement le téléphone. Phone Optimizer explique ce qui aide et ne fait que ce qui fonctionne.
+
+• La mémoire en un coup d'œil : RAM utilisée, libre et en cache
+• Utilisation du stockage avec un raccourci pour libérer de l'espace
+• Trouvez les applis que vous utilisez rarement et celles qui tournent en arrière-plan
+• En un geste : infos de l'appli, batterie, restriction en arrière-plan ou désinstallation
+• Arrêtez les applis en arrière-plan lorsque Android le permet
+• Mode avancé facultatif avec Shizuku ou root : mémoire par appli, arrêt forcé, blocage en arrière-plan
+
+Vos données d'utilisation restent sur votre téléphone. Gratuit avec une petite publicité ; un achat unique Pro supprime les pubs et débloque le mode avancé.
+
+=== gu (Gujarati) ===
+Short description: ફોન ધીમો કેમ છે તે જુઓ, બેકગ્રાઉન્ડ ઍપ બંધ કરો અને પ્રામાણિકપણે મેમરી ખાલી કરો.
+Full description:
+Phone Optimizer બતાવે છે કે તમારા ફોનની મેમરી, સ્ટોરેજ અને બૅટરી ખરેખર શું વાપરે છે, અને સુધારવા માટે સીધા યોગ્ય Android સેટિંગ પર લઈ જાય છે. 2 થી 8 GB RAM વાળા ફોન માટે બનાવેલ.
+
+કોઈ નકલી "બૂસ્ટ" બટન નથી: Android પોતે મેમરી સંભાળે છે, અને બધી બેકગ્રાઉન્ડ ઍપ બંધ કરવાથી ફોન સામાન્ય રીતે વધુ ધીમો થાય છે. Phone Optimizer સમજાવે છે કે શું ખરેખર મદદ કરે છે અને માત્ર તે જ કરે છે.
+
+• એક નજરે મેમરી: વપરાયેલી, ખાલી અને કૅશ કરેલી RAM
+• સ્ટોરેજ વપરાશ અને જગ્યા ખાલી કરવા શૉર્ટકટ
+• ઓછી વપરાતી ઍપ અને બેકગ્રાઉન્ડમાં ચાલતી ઍપ શોધો
+• એક ટૅપમાં ઍપ માહિતી, બૅટરી સેટિંગ, બેકગ્રાઉન્ડ મર્યાદા અથવા અનઇન્સ્ટૉલ
+• Android મંજૂરી આપે ત્યાં બેકગ્રાઉન્ડ ઍપ બંધ કરો
+• Shizuku અથવા રૂટ સાથે વૈકલ્પિક ઍડવાન્સ્ડ મોડ: દરેક ઍપની મેમરી, ફોર્સ સ્ટૉપ, બેકગ્રાઉન્ડમાં ચાલવું અટકાવો
+
+તમારો વપરાશ ડેટા ફોન પર જ રહે છે. નાની જાહેરાત સાથે મફત; એક વખતનું Pro અપગ્રેડ જાહેરાતો દૂર કરે છે અને ઍડવાન્સ્ડ મોડ ખોલે છે.
+
+=== hi-IN (Hindi) ===
+Short description: देखें फ़ोन क्यों धीमा है, बैकग्राउंड ऐप रोकें और मेमोरी खाली करें।
+Full description:
+Phone Optimizer दिखाता है कि आपके फ़ोन की मेमोरी, स्टोरेज और बैटरी असल में कौन इस्तेमाल कर रहा है, और ठीक करने के लिए सीधे सही Android सेटिंग पर ले जाता है। 2 से 8 GB RAM वाले फ़ोन के लिए बना है।
+
+कोई नकली "बूस्ट" बटन नहीं: Android खुद मेमोरी संभालता है, और सारे बैकग्राउंड ऐप बंद करने से फ़ोन अक्सर और धीमा हो जाता है। Phone Optimizer बताता है कि असल में क्या मदद करता है और सिर्फ़ वही करता है जो काम करता है।
+
+• एक नज़र में मेमोरी: इस्तेमाल हुई, खाली और कैश्ड RAM
+• स्टोरेज का इस्तेमाल और जगह खाली करने का शॉर्टकट
+• कम इस्तेमाल होने वाले और बैकग्राउंड में चलने वाले ऐप ढूँढें
+• एक टैप में ऐप जानकारी, बैटरी सेटिंग, बैकग्राउंड सीमा या अनइंस्टॉल
+• जहाँ Android अनुमति देता है वहाँ बैकग्राउंड ऐप रोकें
+• Shizuku या रूट के साथ वैकल्पिक एडवांस्ड मोड: हर ऐप की मेमोरी, फ़ोर्स स्टॉप, बैकग्राउंड में चलना रोकें
+
+आपका इस्तेमाल डेटा फ़ोन पर ही रहता है। छोटे विज्ञापन के साथ मुफ़्त; एक बार का Pro अपग्रेड विज्ञापन हटाता है और एडवांस्ड मोड खोलता है।
+
+=== hu-HU (Hungarian) ===
+Short description: Nézd meg, mi lassítja a telefont, állítsd le a háttéralkalmazásokat.
+Full description:
+A Phone Optimizer megmutatja, mi használja valójában a telefon memóriáját, tárhelyét és akkumulátorát, és egyenesen a megfelelő Android-beállításhoz visz. 2–8 GB RAM-mal rendelkező telefonokhoz.
+
+Nincsenek hamis „gyorsító” gombok: az Android maga kezeli a memóriát, és az összes háttéralkalmazás bezárása általában lassabbá teszi a telefont. A Phone Optimizer elmagyarázza, mi segít, és csak azt teszi, ami működik.
+
+• Memória egy pillantással: használt, szabad és gyorsítótárazott RAM
+• Tárhelyhasználat parancsikonnal a hely felszabadításához
+• Keresd meg a ritkán használt és a háttérben futó alkalmazásokat
+• Egy koppintással az alkalmazásinfóhoz, akkubeállításokhoz, háttérkorlátozáshoz vagy eltávolításhoz
+• Háttéralkalmazások leállítása, ahol az Android engedi
+• Opcionális haladó mód Shizukuval vagy roottal: alkalmazásonkénti memória, kényszerített leállítás, háttérfutás tiltása
+
+A használati adataid a telefonon maradnak. Ingyenes egy kis hirdetéssel; az egyszeri Pro frissítés eltávolítja a hirdetéseket és feloldja a haladó módot.
+
+=== id (Indonesian) ===
+Short description: Lihat apa yang membuat ponsel lambat, hentikan aplikasi latar, kosongkan memori.
+Full description:
+Phone Optimizer menunjukkan apa yang benar-benar memakai memori, penyimpanan, dan baterai ponsel Anda, lalu membawa Anda langsung ke setelan Android yang tepat. Dibuat untuk ponsel dengan RAM 2–8 GB.
+
+Tanpa tombol "boost" palsu: Android mengelola memori sendiri, dan menutup semua aplikasi latar biasanya justru membuat ponsel lebih lambat. Phone Optimizer menjelaskan apa yang membantu dan hanya melakukan yang berhasil.
+
+• Memori sekilas: RAM terpakai, kosong, dan dalam cache
+• Pemakaian penyimpanan dengan pintasan untuk mengosongkan ruang
+• Temukan aplikasi yang jarang dipakai dan yang berjalan di latar belakang
+• Sekali ketuk ke info aplikasi, setelan baterai, batasan latar belakang, atau copot
+• Hentikan aplikasi latar jika Android mengizinkan
+• Mode Lanjutan opsional dengan Shizuku atau root: memori per aplikasi, paksa berhenti, blokir berjalan di latar
+
+Data penggunaan Anda tetap di ponsel. Gratis dengan iklan kecil; upgrade Pro sekali bayar menghapus iklan dan membuka mode Lanjutan.
+
+=== it-IT (Italian) ===
+Short description: Scopri cosa rallenta il telefono, ferma le app in background e libera memoria.
+Full description:
+Phone Optimizer ti mostra cosa usa davvero la memoria, lo spazio e la batteria del telefono e ti porta subito all'impostazione Android giusta. Pensato per telefoni con 2-8 GB di RAM.
+
+Niente finti pulsanti "boost": Android gestisce la memoria da solo e chiudere tutte le app in background di solito rende il telefono più lento. Phone Optimizer spiega cosa aiuta e fa solo ciò che funziona.
+
+• La memoria a colpo d'occhio: RAM usata, libera e in cache
+• Uso dello spazio con scorciatoia per liberarlo
+• Trova le app che usi raramente e quelle attive in background
+• Con un tocco: info app, batteria, limiti in background o disinstallazione
+• Ferma le app in background dove Android lo consente
+• Modalità avanzata facoltativa con Shizuku o root: memoria per app, arresto forzato, blocco in background
+
+I tuoi dati di utilizzo restano sul telefono. Gratis con un piccolo annuncio; l'upgrade Pro una tantum rimuove gli annunci e sblocca la modalità avanzata.
+
+=== iw-IL (Hebrew) ===
+Short description: גלו מה מאט את הטלפון, עצרו אפליקציות ברקע ופנו זיכרון בכנות.
+Full description:
+Phone Optimizer מראה מה באמת משתמש בזיכרון, באחסון ובסוללה של הטלפון, ומעביר אתכם ישר להגדרת Android המתאימה. מיועד לטלפונים עם 2–8 GB זיכרון RAM.
+
+בלי כפתורי "האצה" מזויפים: Android מנהל את הזיכרון בעצמו, וסגירת כל האפליקציות ברקע בדרך כלל מאטה את הטלפון. Phone Optimizer מסביר מה עוזר ועושה רק את מה שעובד.
+
+• הזיכרון במבט אחד: RAM בשימוש, פנוי ובמטמון
+• שימוש באחסון עם קיצור דרך לפינוי מקום
+• מצאו אפליקציות שאתם כמעט לא משתמשים בהן ואת אלה שפועלות ברקע
+• בהקשה אחת: פרטי אפליקציה, הגדרות סוללה, הגבלת רקע או הסרה
+• עצירת אפליקציות ברקע היכן ש-Android מאפשר
+• מצב מתקדם אופציונלי עם Shizuku או root: זיכרון לכל אפליקציה, עצירה כפויה, חסימת ריצה ברקע
+
+נתוני השימוש שלכם נשארים בטלפון. חינם עם מודעה קטנה; שדרוג Pro חד-פעמי מסיר מודעות ופותח את המצב המתקדם.
+
+=== ja-JP (Japanese) ===
+Short description: スマホが遅い原因を確認し、バックグラウンドアプリを止めてメモリを空けます。
+Full description:
+Phone Optimizer は、スマホのメモリ・ストレージ・バッテリーを実際に使っているものを表示し、解決に適した Android の設定へ直接案内します。RAM 2〜8 GB のスマホ向けです。
+
+偽の「ブースト」ボタンはありません。Android はメモリを自動で管理しており、バックグラウンドアプリをすべて終了すると、かえって遅くなることがほとんどです。Phone Optimizer は効果のあることを説明し、本当に効くことだけを行います。
+
+• メモリをひと目で確認：使用中・空き・キャッシュの RAM
+• ストレージ使用量と空き容量を増やすショートカット
+• あまり使わないアプリやバックグラウンドで動くアプリを見つける
+• ワンタップでアプリ情報、バッテリー設定、バックグラウンド制限、アンインストールへ
+• Android が許可する範囲でバックグラウンドアプリを停止
+• Shizuku または root による任意の詳細モード：アプリごとのメモリ、強制停止、バックグラウンド実行のブロック
+
+使用データはスマホ内にとどまります。小さな広告付きで無料。買い切りの Pro で広告を削除し、詳細モードを解放できます。
+
+=== kn-IN (Kannada) ===
+Short description: ಫೋನ್ ನಿಧಾನಕ್ಕೆ ಕಾರಣ ನೋಡಿ, ಹಿನ್ನೆಲೆ ಆ್ಯಪ್ ನಿಲ್ಲಿಸಿ, ಮೆಮೊರಿ ಮುಕ್ತಗೊಳಿಸಿ.
+Full description:
+ನಿಮ್ಮ ಫೋನ್‌ನ ಮೆಮೊರಿ, ಸಂಗ್ರಹಣೆ ಮತ್ತು ಬ್ಯಾಟರಿಯನ್ನು ನಿಜವಾಗಿ ಏನು ಬಳಸುತ್ತಿದೆ ಎಂದು Phone Optimizer ತೋರಿಸುತ್ತದೆ ಮತ್ತು ಸರಿಪಡಿಸಲು ನೇರವಾಗಿ ಸರಿಯಾದ Android ಸೆಟ್ಟಿಂಗ್‌ಗೆ ಕರೆದೊಯ್ಯುತ್ತದೆ. 2 ರಿಂದ 8 GB RAM ಇರುವ ಫೋನ್‌ಗಳಿಗಾಗಿ.
+
+ನಕಲಿ "ಬೂಸ್ಟ್" ಬಟನ್‌ಗಳಿಲ್ಲ: Android ತಾನೇ ಮೆಮೊರಿ ನಿರ್ವಹಿಸುತ್ತದೆ, ಎಲ್ಲಾ ಹಿನ್ನೆಲೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚಿದರೆ ಫೋನ್ ಸಾಮಾನ್ಯವಾಗಿ ಇನ್ನಷ್ಟು ನಿಧಾನವಾಗುತ್ತದೆ. ಯಾವುದು ನಿಜವಾಗಿ ಸಹಾಯ ಮಾಡುತ್ತದೆ ಎಂದು Phone Optimizer ವಿವರಿಸುತ್ತದೆ ಮತ್ತು ಕೆಲಸ ಮಾಡುವುದನ್ನು ಮಾತ್ರ ಮಾಡುತ್ತದೆ.
+
+• ಒಂದೇ ನೋಟದಲ್ಲಿ ಮೆಮೊರಿ: ಬಳಸಿದ, ಖಾಲಿ ಮತ್ತು ಕ್ಯಾಶ್ ಮಾಡಿದ RAM
+• ಸಂಗ್ರಹಣೆ ಬಳಕೆ ಮತ್ತು ಸ್ಥಳ ಮುಕ್ತಗೊಳಿಸುವ ಶಾರ್ಟ್‌ಕಟ್
+• ಕಡಿಮೆ ಬಳಸುವ ಮತ್ತು ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಚಲಿಸುವ ಆ್ಯಪ್‌ಗಳನ್ನು ಹುಡುಕಿ
+• ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಆ್ಯಪ್ ಮಾಹಿತಿ, ಬ್ಯಾಟರಿ ಸೆಟ್ಟಿಂಗ್, ಹಿನ್ನೆಲೆ ಮಿತಿ ಅಥವಾ ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್
+• Android ಅನುಮತಿಸುವಲ್ಲಿ ಹಿನ್ನೆಲೆ ಆ್ಯಪ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಿ
+• Shizuku ಅಥವಾ ರೂಟ್‌ನೊಂದಿಗೆ ಐಚ್ಛಿಕ ಸುಧಾರಿತ ಮೋಡ್: ಪ್ರತಿ ಆ್ಯಪ್ ಮೆಮೊರಿ, ಬಲವಂತದ ನಿಲುಗಡೆ, ಹಿನ್ನೆಲೆ ಚಾಲನೆ ತಡೆ
+
+ನಿಮ್ಮ ಬಳಕೆಯ ಡೇಟಾ ಫೋನ್‌ನಲ್ಲೇ ಇರುತ್ತದೆ. ಸಣ್ಣ ಜಾಹೀರಾತಿನೊಂದಿಗೆ ಉಚಿತ; ಒಂದು ಬಾರಿಯ Pro ಅಪ್‌ಗ್ರೇಡ್ ಜಾಹೀರಾತು ತೆಗೆದು ಸುಧಾರಿತ ಮೋಡ್ ತೆರೆಯುತ್ತದೆ.
+
+=== ko-KR (Korean) ===
+Short description: 휴대폰이 느린 이유를 확인하고 백그라운드 앱을 중지해 메모리를 확보하세요.
+Full description:
+Phone Optimizer는 휴대폰의 메모리, 저장공간, 배터리를 실제로 사용하는 것이 무엇인지 보여주고, 해결할 수 있는 Android 설정으로 바로 안내합니다. RAM 2~8GB 휴대폰을 위해 만들었습니다.
+
+가짜 '부스트' 버튼은 없습니다. Android는 메모리를 스스로 관리하며, 백그라운드 앱을 모두 종료하면 오히려 느려지는 경우가 많습니다. Phone Optimizer는 도움이 되는 것을 설명하고 실제로 효과 있는 것만 합니다.
+
+• 메모리 한눈에 보기: 사용 중, 여유, 캐시된 RAM
+• 저장공간 사용량과 공간 확보 바로가기
+• 거의 쓰지 않는 앱과 백그라운드에서 실행되는 앱 찾기
+• 한 번의 탭으로 앱 정보, 배터리 설정, 백그라운드 제한, 제거
+• Android가 허용하는 경우 백그라운드 앱 중지
+• Shizuku 또는 루팅을 통한 선택형 고급 모드: 앱별 메모리, 강제 중지, 백그라운드 실행 차단
+
+사용 데이터는 휴대폰에만 남습니다. 작은 광고와 함께 무료이며, 일회성 Pro 업그레이드로 광고를 없애고 고급 모드를 사용할 수 있습니다.
+=== ml-IN (Malayalam) ===
+Short description: ഫോൺ മന്ദഗതിയുടെ കാരണം കാണുക, പശ്ചാത്തല ആപ്പുകൾ നിർത്തുക.
+Full description:
+നിങ്ങളുടെ ഫോണിന്റെ മെമ്മറി, സ്റ്റോറേജ്, ബാറ്ററി എന്നിവ യഥാർത്ഥത്തിൽ എന്താണ് ഉപയോഗിക്കുന്നതെന്ന് Phone Optimizer കാണിക്കുകയും പരിഹരിക്കാൻ ശരിയായ Android ക്രമീകരണത്തിലേക്ക് നേരിട്ട് എത്തിക്കുകയും ചെയ്യുന്നു. 2 മുതൽ 8 GB വരെ RAM ഉള്ള ഫോണുകൾക്കായി.
+
+വ്യാജ "ബൂസ്റ്റ്" ബട്ടണുകളില്ല: Android സ്വയം മെമ്മറി കൈകാര്യം ചെയ്യുന്നു, എല്ലാ പശ്ചാത്തല ആപ്പുകളും അടച്ചാൽ ഫോൺ സാധാരണയായി കൂടുതൽ മന്ദഗതിയിലാകും. എന്താണ് ശരിക്കും സഹായിക്കുന്നതെന്ന് Phone Optimizer വിശദീകരിക്കുകയും ഫലിക്കുന്നത് മാത്രം ചെയ്യുകയും ചെയ്യുന്നു.
+
+• ഒറ്റനോട്ടത്തിൽ മെമ്മറി: ഉപയോഗിച്ച, സ്വതന്ത്ര, കാഷ് ചെയ്ത RAM
+• സ്റ്റോറേജ് ഉപയോഗവും സ്ഥലം ഒഴിവാക്കാനുള്ള കുറുക്കുവഴിയും
+• അപൂർവമായി ഉപയോഗിക്കുന്നതും പശ്ചാത്തലത്തിൽ പ്രവർത്തിക്കുന്നതുമായ ആപ്പുകൾ കണ്ടെത്തുക
+• ഒറ്റ ടാപ്പിൽ ആപ്പ് വിവരം, ബാറ്ററി ക്രമീകരണം, പശ്ചാത്തല പരിധി അല്ലെങ്കിൽ അൺഇൻസ്റ്റാൾ
+• Android അനുവദിക്കുന്നിടത്ത് പശ്ചാത്തല ആപ്പുകൾ നിർത്തുക
+• Shizuku അല്ലെങ്കിൽ റൂട്ട് ഉപയോഗിച്ച് ഓപ്ഷണൽ അഡ്വാൻസ്ഡ് മോഡ്: ഓരോ ആപ്പിന്റെയും മെമ്മറി, നിർബന്ധിത നിർത്തൽ, പശ്ചാത്തല പ്രവർത്തനം തടയൽ
+
+നിങ്ങളുടെ ഉപയോഗ ഡാറ്റ ഫോണിൽ തന്നെ തുടരും. ചെറിയ പരസ്യത്തോടെ സൗജന്യം; ഒറ്റത്തവണ Pro അപ്‌ഗ്രേഡ് പരസ്യങ്ങൾ നീക്കി അഡ്വാൻസ്ഡ് മോഡ് തുറക്കുന്നു.
+
+=== mr-IN (Marathi) ===
+Short description: फोन मंद का होतो ते पाहा, बॅकग्राउंड ॲप्स थांबवा आणि मेमरी मोकळी करा.
+Full description:
+Phone Optimizer तुमच्या फोनची मेमरी, स्टोरेज आणि बॅटरी नेमके काय वापरत आहे ते दाखवते आणि दुरुस्तीसाठी थेट योग्य Android सेटिंगमध्ये नेते. 2 ते 8 GB RAM असलेल्या फोनसाठी बनवले आहे.
+
+कोणतेही बनावट "बूस्ट" बटण नाही: Android स्वतः मेमरी सांभाळते आणि सर्व बॅकग्राउंड ॲप्स बंद केल्याने फोन सहसा अधिक मंद होतो. Phone Optimizer खरोखर काय मदत करते ते समजावते आणि फक्त जे काम करते तेच करते.
+
+• एका नजरेत मेमरी: वापरलेली, मोकळी आणि कॅश केलेली RAM
+• स्टोरेज वापर आणि जागा मोकळी करण्याचा शॉर्टकट
+• क्वचित वापरले जाणारे आणि बॅकग्राउंडमध्ये चालणारे ॲप्स शोधा
+• एका टॅपमध्ये ॲप माहिती, बॅटरी सेटिंग, बॅकग्राउंड मर्यादा किंवा अनइंस्टॉल
+• Android परवानगी देते तिथे बॅकग्राउंड ॲप्स थांबवा
+• Shizuku किंवा रूटसह पर्यायी प्रगत मोड: प्रत्येक ॲपची मेमरी, फोर्स स्टॉप, बॅकग्राउंडमध्ये चालणे रोखा
+
+तुमचा वापर डेटा फोनवरच राहतो. छोट्या जाहिरातीसह मोफत; एकदाचे Pro अपग्रेड जाहिराती काढते आणि प्रगत मोड उघडते.
+
+=== ms (Malay) ===
+Short description: Lihat apa yang melambatkan telefon, hentikan apl latar dan kosongkan memori.
+Full description:
+Phone Optimizer menunjukkan perkara yang benar-benar menggunakan memori, storan dan bateri telefon anda, lalu membawa anda terus ke tetapan Android yang betul. Dibina untuk telefon dengan RAM 2–8 GB.
+
+Tiada butang "boost" palsu: Android mengurus memori sendiri, dan menutup semua apl latar biasanya menjadikan telefon lebih perlahan. Phone Optimizer menerangkan apa yang membantu dan hanya melakukan apa yang berkesan.
+
+• Memori sepintas lalu: RAM digunakan, bebas dan dalam cache
+• Penggunaan storan dengan pintasan untuk mengosongkan ruang
+• Cari apl yang jarang digunakan dan apl yang berjalan di latar
+• Satu ketikan ke maklumat apl, tetapan bateri, had latar atau nyahpasang
+• Hentikan apl latar jika Android membenarkan
+• Mod Lanjutan pilihan dengan Shizuku atau root: memori setiap apl, henti paksa, sekat larian latar
+
+Data penggunaan anda kekal dalam telefon. Percuma dengan iklan kecil; naik taraf Pro sekali bayar membuang iklan dan membuka mod Lanjutan.
+
+=== no-NO (Norwegian) ===
+Short description: Se hva som gjør telefonen treg, stopp bakgrunnsapper og frigjør minne ærlig.
+Full description:
+Phone Optimizer viser hva som faktisk bruker telefonens minne, lagringsplass og batteri, og tar deg rett til riktig Android-innstilling. Laget for telefoner med 2–8 GB RAM.
+
+Ingen falske «boost»-knapper: Android styrer minnet selv, og å lukke alle bakgrunnsapper gjør vanligvis telefonen tregere. Phone Optimizer forklarer hva som hjelper, og gjør bare det som virker.
+
+• Minne med ett blikk: brukt, ledig og hurtigbufret RAM
+• Lagringsbruk med snarvei for å frigjøre plass
+• Finn apper du sjelden bruker, og apper som kjører i bakgrunnen
+• Ett trykk til appinfo, batteriinnstillinger, bakgrunnsbegrensning eller avinstallering
+• Stopp bakgrunnsapper der Android tillater det
+• Valgfri avansert modus med Shizuku eller root: minne per app, tving avslutning, blokker kjøring i bakgrunnen
+
+Bruksdataene dine blir på telefonen. Gratis med en liten annonse; en engangsoppgradering til Pro fjerner annonser og låser opp avansert modus.
+
+=== nl-NL (Dutch) ===
+Short description: Zie wat je telefoon vertraagt, stop achtergrondapps en maak geheugen vrij.
+Full description:
+Phone Optimizer laat zien wat echt het geheugen, de opslag en de batterij van je telefoon gebruikt, en brengt je direct naar de juiste Android-instelling. Gemaakt voor telefoons met 2–8 GB RAM.
+
+Geen nep-"boost"-knoppen: Android beheert het geheugen zelf, en alle achtergrondapps sluiten maakt telefoons meestal juist trager. Phone Optimizer legt uit wat helpt en doet alleen wat werkt.
+
+• Geheugen in één oogopslag: gebruikt, vrij en gecachet RAM
+• Opslaggebruik met snelkoppeling om ruimte vrij te maken
+• Vind apps die je zelden gebruikt en apps die op de achtergrond draaien
+• Met één tik naar app-info, batterij-instellingen, achtergrondbeperking of verwijderen
+• Stop achtergrondapps waar Android dat toestaat
+• Optionele geavanceerde modus met Shizuku of root: geheugen per app, geforceerd stoppen, achtergrondgebruik blokkeren
+
+Je gebruiksgegevens blijven op je telefoon. Gratis met een kleine advertentie; een eenmalige Pro-upgrade verwijdert advertenties en ontgrendelt de geavanceerde modus.
+
+=== pa (Punjabi) ===
+Short description: ਵੇਖੋ ਫ਼ੋਨ ਕਿਉਂ ਹੌਲੀ ਹੈ, ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਾਂ ਰੋਕੋ ਅਤੇ ਇਮਾਨਦਾਰੀ ਨਾਲ ਮੈਮਰੀ ਖਾਲੀ ਕਰੋ।
+Full description:
+Phone Optimizer ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੀ ਮੈਮਰੀ, ਸਟੋਰੇਜ ਅਤੇ ਬੈਟਰੀ ਅਸਲ ਵਿੱਚ ਕੀ ਵਰਤ ਰਿਹਾ ਹੈ, ਅਤੇ ਠੀਕ ਕਰਨ ਲਈ ਸਿੱਧਾ ਸਹੀ Android ਸੈਟਿੰਗ ਤੇ ਲੈ ਜਾਂਦਾ ਹੈ। 2 ਤੋਂ 8 GB RAM ਵਾਲੇ ਫ਼ੋਨਾਂ ਲਈ ਬਣਾਇਆ ਗਿਆ।
+
+ਕੋਈ ਨਕਲੀ "ਬੂਸਟ" ਬਟਨ ਨਹੀਂ: Android ਆਪ ਮੈਮਰੀ ਸੰਭਾਲਦਾ ਹੈ, ਅਤੇ ਸਾਰੀਆਂ ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਾਂ ਬੰਦ ਕਰਨ ਨਾਲ ਫ਼ੋਨ ਅਕਸਰ ਹੋਰ ਹੌਲੀ ਹੋ ਜਾਂਦਾ ਹੈ। Phone Optimizer ਦੱਸਦਾ ਹੈ ਕਿ ਅਸਲ ਵਿੱਚ ਕੀ ਮਦਦ ਕਰਦਾ ਹੈ ਅਤੇ ਸਿਰਫ਼ ਉਹੀ ਕਰਦਾ ਹੈ ਜੋ ਕੰਮ ਕਰਦਾ ਹੈ।
+
+• ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ ਮੈਮਰੀ: ਵਰਤੀ ਗਈ, ਖਾਲੀ ਅਤੇ ਕੈਸ਼ ਕੀਤੀ RAM
+• ਸਟੋਰੇਜ ਦੀ ਵਰਤੋਂ ਅਤੇ ਥਾਂ ਖਾਲੀ ਕਰਨ ਦਾ ਸ਼ਾਰਟਕੱਟ
+• ਘੱਟ ਵਰਤੀਆਂ ਅਤੇ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੱਲਣ ਵਾਲੀਆਂ ਐਪਾਂ ਲੱਭੋ
+• ਇੱਕ ਟੈਪ ਵਿੱਚ ਐਪ ਜਾਣਕਾਰੀ, ਬੈਟਰੀ ਸੈਟਿੰਗ, ਬੈਕਗ੍ਰਾਊਂਡ ਸੀਮਾ ਜਾਂ ਅਣਇੰਸਟਾਲ
+• ਜਿੱਥੇ Android ਇਜਾਜ਼ਤ ਦਿੰਦਾ ਹੈ ਉੱਥੇ ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਾਂ ਰੋਕੋ
+• Shizuku ਜਾਂ ਰੂਟ ਨਾਲ ਵਿਕਲਪਿਕ ਐਡਵਾਂਸਡ ਮੋਡ: ਹਰ ਐਪ ਦੀ ਮੈਮਰੀ, ਫ਼ੋਰਸ ਸਟਾਪ, ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੱਲਣਾ ਰੋਕੋ
+
+ਤੁਹਾਡਾ ਵਰਤੋਂ ਡਾਟਾ ਫ਼ੋਨ ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ। ਛੋਟੇ ਇਸ਼ਤਿਹਾਰ ਨਾਲ ਮੁਫ਼ਤ; ਇੱਕ ਵਾਰ ਦਾ Pro ਅੱਪਗ੍ਰੇਡ ਇਸ਼ਤਿਹਾਰ ਹਟਾਉਂਦਾ ਹੈ ਅਤੇ ਐਡਵਾਂਸਡ ਮੋਡ ਖੋਲ੍ਹਦਾ ਹੈ।
+
+=== pl-PL (Polish) ===
+Short description: Zobacz, co spowalnia telefon, zatrzymaj aplikacje w tle i zwolnij pamięć.
+Full description:
+Phone Optimizer pokazuje, co naprawdę zużywa pamięć, miejsce i baterię telefonu, i przenosi Cię prosto do właściwego ustawienia Androida. Dla telefonów z 2–8 GB RAM.
+
+Żadnych fałszywych przycisków „przyspiesz”: Android sam zarządza pamięcią, a zamykanie wszystkich aplikacji w tle zwykle spowalnia telefon. Phone Optimizer wyjaśnia, co pomaga, i robi tylko to, co działa.
+
+• Pamięć w skrócie: używana, wolna i podręczna RAM
+• Wykorzystanie miejsca ze skrótem do zwalniania przestrzeni
+• Znajdź aplikacje, których rzadko używasz, i te działające w tle
+• Jednym dotknięciem do informacji o aplikacji, baterii, ograniczeń w tle lub odinstalowania
+• Zatrzymuj aplikacje w tle tam, gdzie Android na to pozwala
+• Opcjonalny tryb zaawansowany z Shizuku lub rootem: pamięć każdej aplikacji, wymuszone zatrzymanie, blokada działania w tle
+
+Dane o użyciu zostają w telefonie. Bezpłatnie z małą reklamą; jednorazowe Pro usuwa reklamy i odblokowuje tryb zaawansowany.
+
+=== pt-BR (Portuguese, Brazil) ===
+Short description: Veja o que deixa o celular lento, pare apps em segundo plano e libere memória.
+Full description:
+O Phone Optimizer mostra o que realmente usa a memória, o armazenamento e a bateria do seu celular e leva você direto à configuração certa do Android. Feito para celulares com 2 a 8 GB de RAM.
+
+Sem botões falsos de "turbinar": o Android gerencia a memória sozinho, e fechar todos os apps em segundo plano costuma deixar o celular mais lento. O Phone Optimizer explica o que ajuda e só faz o que funciona.
+
+• Memória num relance: RAM usada, livre e em cache
+• Uso do armazenamento com atalho para liberar espaço
+• Encontre apps que você quase não usa e os que rodam em segundo plano
+• Com um toque: informações do app, bateria, limite em segundo plano ou desinstalar
+• Pare apps em segundo plano onde o Android permite
+• Modo avançado opcional com Shizuku ou root: memória por app, forçar parada, bloquear segundo plano
+
+Seus dados de uso ficam no celular. Grátis com um pequeno anúncio; o upgrade Pro de pagamento único remove os anúncios e libera o modo avançado.
+
+=== ro (Romanian) ===
+Short description: Vezi ce încetinește telefonul, oprește aplicațiile din fundal, eliberează RAM.
+Full description:
+Phone Optimizer îți arată ce folosește cu adevărat memoria, spațiul și bateria telefonului și te duce direct la setarea Android potrivită. Creat pentru telefoane cu 2–8 GB RAM.
+
+Fără butoane false de „boost”: Android gestionează singur memoria, iar închiderea tuturor aplicațiilor din fundal face de obicei telefonul mai lent. Phone Optimizer explică ce ajută și face doar ce funcționează.
+
+• Memoria dintr-o privire: RAM folosită, liberă și în cache
+• Utilizarea spațiului cu scurtătură pentru eliberare
+• Găsește aplicațiile folosite rar și pe cele care rulează în fundal
+• Cu o atingere la informații aplicație, baterie, restricții în fundal sau dezinstalare
+• Oprește aplicațiile din fundal acolo unde Android permite
+• Mod avansat opțional cu Shizuku sau root: memorie per aplicație, oprire forțată, blocarea rulării în fundal
+
+Datele de utilizare rămân pe telefon. Gratuit cu o reclamă mică; upgrade-ul Pro cu plată unică elimină reclamele și deblochează modul avansat.
+
+=== ru-RU (Russian) ===
+Short description: Узнайте, что тормозит телефон, и остановите фоновые приложения.
+Full description:
+Phone Optimizer показывает, что на самом деле расходует память, хранилище и батарею телефона, и сразу открывает нужную настройку Android. Для телефонов с 2–8 ГБ ОЗУ.
+
+Никаких фальшивых кнопок «ускорить»: Android сам управляет памятью, а закрытие всех фоновых приложений обычно только замедляет телефон. Phone Optimizer объясняет, что действительно помогает, и делает только то, что работает.
+
+• Память с первого взгляда: занятая, свободная и кешированная ОЗУ
+• Использование хранилища и ярлык для освобождения места
+• Найдите приложения, которыми почти не пользуетесь, и работающие в фоне
+• Одним касанием: сведения о приложении, батарея, ограничения фона или удаление
+• Остановка фоновых приложений, где это разрешает Android
+• Необязательный расширенный режим с Shizuku или root: память каждого приложения, принудительная остановка, запрет работы в фоне
+
+Данные об использовании остаются на телефоне. Бесплатно с небольшой рекламой; разовая покупка Pro убирает рекламу и открывает расширенный режим.
+
+=== sv-SE (Swedish) ===
+Short description: Se vad som gör telefonen långsam, stoppa bakgrundsappar och frigör minne ärligt.
+Full description:
+Phone Optimizer visar vad som faktiskt använder telefonens minne, lagring och batteri, och tar dig direkt till rätt Android-inställning. Gjord för telefoner med 2–8 GB RAM.
+
+Inga falska ”boost”-knappar: Android hanterar minnet själv, och att stänga alla bakgrundsappar gör oftast telefonen långsammare. Phone Optimizer förklarar vad som hjälper och gör bara det som fungerar.
+
+• Minnet i en överblick: använt, ledigt och cachat RAM
+• Lagringsanvändning med genväg för att frigöra utrymme
+• Hitta appar du sällan använder och appar som körs i bakgrunden
+• Ett tryck till appinfo, batteriinställningar, bakgrundsbegränsning eller avinstallation
+• Stoppa bakgrundsappar där Android tillåter det
+• Valfritt avancerat läge med Shizuku eller root: minne per app, tvinga stopp, blockera körning i bakgrunden
+
+Din användningsdata stannar i telefonen. Gratis med en liten annons; en engångsuppgradering till Pro tar bort annonser och låser upp avancerat läge.
+
+=== sw (Swahili) ===
+Short description: Ona kinachopunguza kasi ya simu na usimamishe programu za chinichini.
+Full description:
+Phone Optimizer inakuonyesha kinachotumia kweli kumbukumbu, hifadhi na betri ya simu yako, na kukupeleka moja kwa moja kwenye mpangilio sahihi wa Android. Imetengenezwa kwa simu zenye RAM ya GB 2 hadi 8.
+
+Hakuna vitufe bandia vya "kuongeza kasi": Android hudhibiti kumbukumbu yenyewe, na kufunga programu zote za chinichini kwa kawaida hufanya simu kuwa polepole zaidi. Phone Optimizer inaeleza kinachosaidia na hufanya tu kinachofanya kazi.
+
+• Kumbukumbu kwa haraka: RAM iliyotumika, iliyo wazi na iliyohifadhiwa
+• Matumizi ya hifadhi pamoja na njia ya mkato ya kutoa nafasi
+• Tafuta programu unazotumia mara chache na zinazoendeshwa chinichini
+• Gusa mara moja kufikia maelezo ya programu, betri, vikwazo vya chinichini au kuondoa
+• Simamisha programu za chinichini pale Android inaporuhusu
+• Hali ya Kina ya hiari kwa Shizuku au root: kumbukumbu ya kila programu, kulazimisha kusimamisha, kuzuia kuendeshwa chinichini
+
+Data yako ya matumizi hubaki kwenye simu. Bure pamoja na tangazo dogo; uboreshaji wa Pro wa malipo ya mara moja huondoa matangazo na kufungua Hali ya Kina.
+
+=== ta-IN (Tamil) ===
+Short description: போன் மெதுவாக இருக்கும் காரணம் பாருங்கள், பின்னணி ஆப்ஸை நிறுத்துங்கள்.
+Full description:
+உங்கள் போனின் நினைவகம், சேமிப்பகம், பேட்டரியை உண்மையில் எது பயன்படுத்துகிறது என்பதை Phone Optimizer காட்டி, சரிசெய்ய நேரடியாகச் சரியான Android அமைப்புக்கு அழைத்துச் செல்கிறது. 2 முதல் 8 GB RAM உள்ள போன்களுக்காக.
+
+போலி "பூஸ்ட்" பொத்தான்கள் இல்லை: Android தானே நினைவகத்தை நிர்வகிக்கிறது, எல்லா பின்னணி ஆப்ஸையும் மூடுவது பொதுவாக போனை இன்னும் மெதுவாக்கும். எது உண்மையில் உதவுகிறது என்பதை Phone Optimizer விளக்குகிறது, வேலை செய்வதை மட்டுமே செய்கிறது.
+
+• ஒரே பார்வையில் நினைவகம்: பயன்படுத்திய, காலியான, கேஷ் செய்யப்பட்ட RAM
+• சேமிப்பகப் பயன்பாடு மற்றும் இடத்தை விடுவிக்கும் குறுக்குவழி
+• அரிதாகப் பயன்படுத்தும் மற்றும் பின்னணியில் இயங்கும் ஆப்ஸைக் கண்டறியுங்கள்
+• ஒரே தட்டலில் ஆப் தகவல், பேட்டரி அமைப்பு, பின்னணி வரம்பு அல்லது நிறுவல் நீக்கம்
+• Android அனுமதிக்கும் இடங்களில் பின்னணி ஆப்ஸை நிறுத்துங்கள்
+• Shizuku அல்லது ரூட் மூலம் விருப்ப மேம்பட்ட பயன்முறை: ஒவ்வொரு ஆப்பின் நினைவகம், கட்டாய நிறுத்தம், பின்னணி இயக்கத்தைத் தடுத்தல்
+
+உங்கள் பயன்பாட்டுத் தரவு போனிலேயே இருக்கும். சிறிய விளம்பரத்துடன் இலவசம்; ஒருமுறை Pro மேம்படுத்தல் விளம்பரங்களை நீக்கி மேம்பட்ட பயன்முறையைத் திறக்கும்.
+
+=== te-IN (Telugu) ===
+Short description: ఫోన్ నెమ్మదికి కారణం చూడండి, బ్యాక్‌గ్రౌండ్ యాప్‌లు ఆపండి.
+Full description:
+మీ ఫోన్ మెమరీ, స్టోరేజ్, బ్యాటరీని నిజంగా ఏది వాడుతోందో Phone Optimizer చూపిస్తుంది మరియు సరిచేయడానికి నేరుగా సరైన Android సెట్టింగ్‌కు తీసుకెళ్తుంది. 2 నుండి 8 GB RAM ఉన్న ఫోన్‌ల కోసం.
+
+నకిలీ "బూస్ట్" బటన్‌లు లేవు: Android తానే మెమరీని నిర్వహిస్తుంది, అన్ని బ్యాక్‌గ్రౌండ్ యాప్‌లను మూసేస్తే ఫోన్ సాధారణంగా మరింత నెమ్మదిస్తుంది. ఏది నిజంగా సహాయపడుతుందో Phone Optimizer వివరిస్తుంది, పని చేసేదే చేస్తుంది.
+
+• ఒక్క చూపులో మెమరీ: వాడిన, ఖాళీ, క్యాష్ చేసిన RAM
+• స్టోరేజ్ వినియోగం మరియు స్థలం ఖాళీ చేసే షార్ట్‌కట్
+• అరుదుగా వాడే యాప్‌లు, బ్యాక్‌గ్రౌండ్‌లో నడిచే యాప్‌లు కనుగొనండి
+• ఒక్క ట్యాప్‌లో యాప్ సమాచారం, బ్యాటరీ సెట్టింగ్, బ్యాక్‌గ్రౌండ్ పరిమితి లేదా అన్‌ఇన్‌స్టాల్
+• Android అనుమతించిన చోట బ్యాక్‌గ్రౌండ్ యాప్‌లు ఆపండి
+• Shizuku లేదా రూట్‌తో ఐచ్ఛిక అడ్వాన్స్‌డ్ మోడ్: ప్రతి యాప్ మెమరీ, ఫోర్స్ స్టాప్, బ్యాక్‌గ్రౌండ్ రన్ నిరోధం
+
+మీ వినియోగ డేటా ఫోన్‌లోనే ఉంటుంది. చిన్న ప్రకటనతో ఉచితం; ఒక్కసారి Pro అప్‌గ్రేడ్ ప్రకటనలను తొలగించి అడ్వాన్స్‌డ్ మోడ్‌ను తెరుస్తుంది.
+
+=== th (Thai) ===
+Short description: ดูว่าอะไรทำให้มือถือช้า หยุดแอปเบื้องหลัง และคืนหน่วยความจำอย่างตรงไปตรงมา
+Full description:
+Phone Optimizer แสดงว่าอะไรใช้หน่วยความจำ พื้นที่เก็บข้อมูล และแบตเตอรี่ของมือถือคุณจริง ๆ และพาคุณไปยังการตั้งค่า Android ที่ถูกต้องโดยตรง สร้างมาสำหรับมือถือที่มี RAM 2–8 GB
+
+ไม่มีปุ่ม "เร่งความเร็ว" ปลอม: Android จัดการหน่วยความจำเอง และการปิดแอปเบื้องหลังทั้งหมดมักทำให้มือถือช้าลง Phone Optimizer อธิบายว่าอะไรช่วยได้จริง และทำเฉพาะสิ่งที่ได้ผล
+
+• ดูหน่วยความจำได้ในพริบตา: RAM ที่ใช้ ว่าง และแคช
+• การใช้พื้นที่เก็บข้อมูลพร้อมทางลัดเพื่อเพิ่มพื้นที่
+• ค้นหาแอปที่แทบไม่ได้ใช้และแอปที่ทำงานเบื้องหลัง
+• แตะครั้งเดียวไปยังข้อมูลแอป การตั้งค่าแบตเตอรี่ การจำกัดเบื้องหลัง หรือถอนการติดตั้ง
+• หยุดแอปเบื้องหลังในกรณีที่ Android อนุญาต
+• โหมดขั้นสูงเสริมด้วย Shizuku หรือรูท: หน่วยความจำของแต่ละแอป บังคับหยุด บล็อกการทำงานเบื้องหลัง
+
+ข้อมูลการใช้งานของคุณอยู่บนมือถือเท่านั้น ใช้ฟรีพร้อมโฆษณาขนาดเล็ก อัปเกรด Pro แบบจ่ายครั้งเดียวจะลบโฆษณาและปลดล็อกโหมดขั้นสูง
+
+=== tr-TR (Turkish) ===
+Short description: Telefonunuzu neyin yavaşlattığını görün, arka plan uygulamalarını durdurun.
+Full description:
+Phone Optimizer, telefonunuzun belleğini, depolama alanını ve pilini gerçekte neyin kullandığını gösterir ve sizi doğrudan doğru Android ayarına götürür. 2–8 GB RAM'li telefonlar için yapıldı.
+
+Sahte "hızlandır" düğmeleri yok: Android belleği kendisi yönetir ve tüm arka plan uygulamalarını kapatmak telefonu genellikle daha da yavaşlatır. Phone Optimizer neyin işe yaradığını açıklar ve yalnızca işe yarayanı yapar.
+
+• Bir bakışta bellek: kullanılan, boş ve önbellekteki RAM
+• Depolama kullanımı ve yer açma kısayolu
+• Nadiren kullandığınız ve arka planda çalışan uygulamaları bulun
+• Tek dokunuşla uygulama bilgisi, pil ayarları, arka plan kısıtlaması veya kaldırma
+• Android'in izin verdiği yerlerde arka plan uygulamalarını durdurun
+• Shizuku veya root ile isteğe bağlı gelişmiş mod: uygulama başına bellek, zorla durdurma, arka planda çalışmayı engelleme
+
+Kullanım verileriniz telefonunuzda kalır. Küçük bir reklamla ücretsiz; tek seferlik Pro yükseltmesi reklamları kaldırır ve gelişmiş modu açar.
+
+=== uk (Ukrainian) ===
+Short description: Дізнайтеся, що гальмує телефон, зупиніть фонові застосунки та звільніть пам'ять.
+Full description:
+Phone Optimizer показує, що насправді використовує пам'ять, сховище та батарею телефона, і одразу відкриває потрібне налаштування Android. Для телефонів з 2–8 ГБ ОЗП.
+
+Жодних фальшивих кнопок «прискорити»: Android сам керує пам'яттю, а закриття всіх фонових застосунків зазвичай лише сповільнює телефон. Phone Optimizer пояснює, що справді допомагає, і робить лише те, що працює.
+
+• Пам'ять з першого погляду: зайнята, вільна та кешована ОЗП
+• Використання сховища з ярликом для звільнення місця
+• Знайдіть застосунки, якими майже не користуєтеся, і ті, що працюють у фоні
+• Одним дотиком: відомості про застосунок, батарея, обмеження фону або видалення
+• Зупинка фонових застосунків там, де дозволяє Android
+• Необов'язковий розширений режим із Shizuku або root: пам'ять кожного застосунку, примусова зупинка, заборона роботи у фоні
+
+Дані про використання залишаються на телефоні. Безкоштовно з невеликою рекламою; разова покупка Pro прибирає рекламу та відкриває розширений режим.
+
+=== ur (Urdu) ===
+Short description: دیکھیں فون کیوں سست ہے، بیک گراؤنڈ ایپس روکیں اور ایمانداری سے میموری خالی کریں۔
+Full description:
+Phone Optimizer دکھاتا ہے کہ آپ کے فون کی میموری، اسٹوریج اور بیٹری اصل میں کیا استعمال کر رہا ہے، اور ٹھیک کرنے کے لیے سیدھا درست Android سیٹنگ پر لے جاتا ہے۔ 2 سے 8 GB RAM والے فونز کے لیے بنایا گیا۔
+
+کوئی جعلی "بوسٹ" بٹن نہیں: Android خود میموری سنبھالتا ہے، اور تمام بیک گراؤنڈ ایپس بند کرنے سے فون عموماً مزید سست ہو جاتا ہے۔ Phone Optimizer بتاتا ہے کہ اصل میں کیا مدد کرتا ہے اور صرف وہی کرتا ہے جو کام کرتا ہے۔
+
+• ایک نظر میں میموری: استعمال شدہ، خالی اور کیش شدہ RAM
+• اسٹوریج کا استعمال اور جگہ خالی کرنے کا شارٹ کٹ
+• کم استعمال ہونے والی اور بیک گراؤنڈ میں چلنے والی ایپس تلاش کریں
+• ایک ٹیپ میں ایپ کی معلومات، بیٹری سیٹنگ، بیک گراؤنڈ حد یا ان انسٹال
+• جہاں Android اجازت دے وہاں بیک گراؤنڈ ایپس روکیں
+• Shizuku یا روٹ کے ساتھ اختیاری ایڈوانسڈ موڈ: ہر ایپ کی میموری، فورس اسٹاپ، بیک گراؤنڈ میں چلنا روکیں
+
+آپ کا استعمال کا ڈیٹا فون پر ہی رہتا ہے۔ چھوٹے اشتہار کے ساتھ مفت؛ ایک بار کا Pro اپ گریڈ اشتہارات ہٹاتا ہے اور ایڈوانسڈ موڈ کھولتا ہے۔
+
+=== vi (Vietnamese) ===
+Short description: Xem điều gì làm chậm điện thoại, dừng ứng dụng chạy nền và giải phóng bộ nhớ.
+Full description:
+Phone Optimizer cho bạn thấy điều gì thực sự dùng bộ nhớ, dung lượng và pin của điện thoại, rồi đưa bạn thẳng đến cài đặt Android phù hợp. Dành cho điện thoại có RAM 2–8 GB.
+
+Không có nút "tăng tốc" giả: Android tự quản lý bộ nhớ, và đóng mọi ứng dụng chạy nền thường làm điện thoại chậm hơn. Phone Optimizer giải thích điều gì giúp ích và chỉ làm những gì hiệu quả.
+
+• Bộ nhớ trong nháy mắt: RAM đã dùng, còn trống và bộ nhớ đệm
+• Dung lượng đã dùng kèm lối tắt để giải phóng
+• Tìm ứng dụng ít dùng và ứng dụng chạy nền
+• Một chạm tới thông tin ứng dụng, cài đặt pin, giới hạn chạy nền hoặc gỡ cài đặt
+• Dừng ứng dụng chạy nền khi Android cho phép
+• Chế độ Nâng cao tùy chọn với Shizuku hoặc root: bộ nhớ từng ứng dụng, buộc dừng, chặn chạy nền
+
+Dữ liệu sử dụng của bạn ở lại trên điện thoại. Miễn phí với quảng cáo nhỏ; nâng cấp Pro trả một lần sẽ gỡ quảng cáo và mở chế độ Nâng cao.
+
+=== zh-CN (Chinese, Simplified) ===
+Short description: 看清是什么让手机变慢，停止后台应用，诚实地释放内存。
+Full description:
+Phone Optimizer 会显示真正占用手机内存、存储空间和电量的是什么，并直接带你前往合适的 Android 设置进行处理。专为 2–8 GB 内存的手机打造。
+
+没有虚假的"加速"按钮：Android 会自行管理内存，强行关闭所有后台应用通常只会让手机更慢。Phone Optimizer 会解释什么才真正有用，并且只做有效的事。
+
+• 内存一目了然：已用、可用和缓存的内存
+• 存储空间用量，并提供释放空间的快捷入口
+• 找出很少使用的应用和在后台运行的应用
+• 一键进入应用信息、电池设置、后台限制或卸载
+• 在 Android 允许的情况下停止后台应用
+• 可选的高级模式（需 Shizuku 或 root）：各应用内存、强行停止、禁止后台运行
+
+你的使用数据只保存在手机上。免费使用，带有小型广告；一次性购买 Pro 即可去除广告并解锁高级模式。
+
+=== zh-TW (Chinese, Traditional) ===
+Short description: 看清是什麼讓手機變慢，停止背景應用程式，誠實地釋放記憶體。
+Full description:
+Phone Optimizer 會顯示真正占用手機記憶體、儲存空間和電量的是什麼，並直接帶你前往合適的 Android 設定。專為 2–8 GB 記憶體的手機打造。
+
+沒有虛假的「加速」按鈕：Android 會自行管理記憶體，強制關閉所有背景應用程式通常只會讓手機更慢。Phone Optimizer 會說明什麼才真正有幫助，並且只做有效的事。
+
+• 記憶體一目了然：已用、可用和快取的記憶體
+• 儲存空間用量，並提供釋放空間的捷徑
+• 找出很少使用和在背景執行的應用程式
+• 一鍵前往應用程式資訊、電池設定、背景限制或解除安裝
+• 在 Android 允許時停止背景應用程式
+• 選用的進階模式（需 Shizuku 或 root）：各應用程式記憶體、強制停止、禁止背景執行
+
+你的使用資料只會留在手機上。免費使用並顯示小型廣告；一次性購買 Pro 即可移除廣告並解鎖進階模式。
